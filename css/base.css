@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--pm-bg-color);
+    font-family: "Poppins", sans-serif;
+
+    /* Following Disables Text Selection */
+    -webkit-user-select: none; /* Chrome, Safari */
+    -ms-user-select: none;     /* Edge */
+    user-select: none;   
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+.flex{
+    display: flex;
+}
+.wrap{
+    flex-wrap: wrap;
+}
+li{
+    list-style: none;
+    text-wrap: nowrap;
+    cursor: pointer;
+}
+ul, li, h4{
+    background-color: transparent;
+}
+.center{
+    align-items: center;
+}
+.btn1{
+    background-color: var(--tr-bg-color);
+    color: var(--tr-font-color);
+    padding: 5px 20px;
+    border-radius: 20px;
+    font-weight: bolder;
+    margin: 5px 0;
+    border: none;
+    transition: transform 0.2s ease;
+}
+.btn1:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#circle{
+    border-radius: 50%;
+}

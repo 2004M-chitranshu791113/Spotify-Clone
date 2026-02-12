@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="icon" type="image/png" href="images/logo.png" sizes="64x64">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/variable.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div id="overlay"></div>  <!--It blurs everything-->
+
+    <div id="playerModal" class="flex">
+        <img id="titleimg" src="images/t1i1.jpg" alt="img">
+        <div class="playerModal-content flex">
+            <div class="details flex">
+                <div>
+                    <h4 id="playerTitle">Song Name</h4>
+                    <h5 id="caption">Singers</h5>
+                </div>
+                <div class="close"><button>&#10005;</button></div>
+            </div>
+
+            <div class="player-controls flex">
+                <div class="play-track flex">
+                    <input id="progressBar" type="range" id="play" min="0" max="1" step="0.01" value="0">
+                    <p id="time">00:00</p>
+                </div>
+                <div class="icons flex">
+                    <img class="gif" src="images/playing.gif" alt="gif">
+                    <div class="icons-font-awesome flex">
+                        <!-- fontawesome icons -->
+                        <i class="master-backward fas fa-2x fa-backward"></i>
+                        <i class="master-play fas fa-2x fa-play"></i>
+                        <i class="master-forward fas fa-2x fa-forward"></i>
+                    </div>
+                    <div class="sound flex">
+                        <i id="volumeBtn" class="fas fa-2x fa-volume-up"></i>
+                        <input id="volume" type="range" id="volume" min="0" max="1" step="0.01" value="1">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="flex center">
+        <div class="left flex center">
+            <div class="logo circle center"><img src="images/logo.png" alt="Spotify"></div>
+            <div class="home circle center"><img src="images/home.png" alt="Home"></div>
+            <div class="search flex center">
+                <img src="images/search.png" alt="search">
+                <input type="text" placeholder="What do you want to play?">
+                <img class="circle" src="images/browse.jpg" alt="browse">
+            </div>
+        </div>
+        <div class="right flex center">
+            <ul class="right-left flex center">
+                <li>Premium</li>
+                <li>Support</li>
+                <li>Download</li>
+            </ul>
+            <ul class="right-right flex center">
+                <li><span><img src="images/install.png" alt=""></span>Install App</li>
+                <li>Sign up</li>
+                <p class="btn1">Log in</p>
+            </ul>
+        </div>
+    </nav>
+    <section>
+        <aside>
+            <div class="aside-heading flex">
+                <h4>Your Library</h4>
+                <button>Create</button>
+            </div>
+            <div class="first-playlist">
+                <h4>Create your first playlist</h4>
+                <p>It's easy, we'll help you</p>
+                <button class="btn1">Create playlist</button>
+            </div>
+            <div class="find-podcast">
+                <h4>Let's find some podcast to follow</h4>
+                <p>We'll keep you updated on new episodes</p>
+                <button class="btn1">Browse podcasts</button>
+            </div>
+            <div class="links">
+                <ul class="imp-links flex wrap">
+                    <li>Legal</li>
+                    <li>Safety & Privacy Center</li>
+                    <li>Privacy Policy</li>
+                    <li>Cookies</li>
+                    <li>About Ads</li>
+                    <li>Accessibility</li>
+                </ul>
+                <p>Cookies</p>
+                <button  class="language"><span><img src="images/language.png" alt="language"></span>English</button>
+            </div>
+        </aside>
+        <main>
+            <div class="trending-songs carousel-viewport">
+                <div class="heading">
+                    <h2>Trending Songs</h2>
+                    <p>show all</p>
+                </div>
+                <div class="carousel-track flex">
+                    <div class="card music">
+                        <img src="images/t1i1.jpg" alt="img">
+                        <h5>Jee Liya</h5>
+                        <p>Adarsh Gourav, Chakori Dwivedi, Aditya N., Lothika</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t1i2.jpg" alt="img">
+                        <h5>Dil Lagana Mana Tha</h5>
+                        <p>Krish Mondal, Kishore Mondal, Devv Sadaana, Kunaal Vermaa</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t1i3.jpg" alt="img">
+                        <h5>Kithe Reh Gaya</h5>
+                        <p>Neeti Mohan, Abhijit Vaghani</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t1i4.jpg" alt="img">
+                        <h5>Deadly Zone</h5>
+                        <p>Dhanda Nyoliwala</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t1i5.jpg" alt="img">
+                        <h5>Babbar Sherni</h5>
+                        <p>Sarthak Kalyani, Dee MC, Shruti Shukla</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t1i6.jpg" alt="img">
+                        <h5>Maatrubhumi</h5>
+                        <p>	Himesh Reshammiya, Arijit Singh, Shreya Ghoshal, Master Mani Dharamkot</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t1i7.jpg" alt="img">
+                        <h5>Inqalabi Ziddi</h5>
+                        <p>Kumaar, A.R. Rahman, Shreya Ghoshal</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t1i8.jpg" alt="img">
+                        <h5>Ishq Ka Fever</h5>
+                        <p>Gulzar, Vishal Bhardwaj, Arijit Singh</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t1i9.jpg" alt="img">
+                        <h5>Welcome</h5>
+                        <p>Shaan, Sowmya Raoh, Wajid Khan</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t1i10.jpg" alt="img">
+                        <h5>Tera Mera Saath</h5>
+                        <p>Priya Saraiya, Tushar Joshi, Sumedha Karmahe, White Noise Collectives</p>
+                    </div>
+                </div>
+            </div>
+            <div class="popular-artists carousel-viewport">
+                <div class="heading">
+                    <h2>Popular Artists</h2>
+                    <p>show all</p>
+                </div>
+                <div class="carousel-track flex">
+                    <div class="card">
+                        <img id="circle" src="images/t2i1.jfif" alt="img">
+                        <h5>Pritam</h5>
+                        <p>Artist</p>
+                    </div>
+                    <div class="card">
+                        <img id="circle" src="images/t2i2.jfif" alt="img">
+                        <h5>A.R. Rehman</h5>
+                        <p>Artist</p>
+                    </div>
+                    <div class="card">
+                        <img id="circle" src="images/t2i3.jfif" alt="img">
+                        <h5>Arijit Singh</h5>
+                        <p>Artist</p>
+                    </div>
+                    <div class="card">
+                        <img id="circle" src="images/t2i4.jfif" alt="img">
+                        <h5>Sachin-Jigar</h5>
+                        <p>Artists</p>
+                    </div>
+                    <div class="card">
+                        <img id="circle" src="images/t2i5.jfif" alt="img">
+                        <h5>Vishal-Shekhar</h5>
+                        <p>Artists</p>
+                    </div>
+                    <div class="card">
+                        <img id="circle" src="images/t2i6.jfif" alt="img">
+                        <h5>Atif Aslam</h5>
+                        <p>Artist</p>
+                    </div>
+                    <div class="card">
+                        <img id="circle" src="images/t2i7.jfif" alt="img">
+                        <h5>Anirudh Ravichander</h5>
+                        <p>Artist</p>
+                    </div>
+                    <div class="card">
+                        <img id="circle" src="images/t2i8.jfif" alt="img">
+                        <h5>Udit Narayan</h5>
+                        <p>Artist</p>
+                    </div>
+                    <div class="card">
+                        <img id="circle" src="images/t2i9.jfif" alt="img">
+                        <h5>Honey Singh</h5>
+                        <p>Artist</p>
+                    </div>
+                    <div class="card">
+                        <img id="circle" src="images/t2i10.jfif" alt="img">
+                        <h5>Shankar-Ehsaan-Loy</h5>
+                        <p>Artists</p>
+                    </div>
+                </div>
+            </div>
+            <div class="popular-albums carousel-viewport">
+                <div class="heading">
+                    <h2>Popular albums and singles</h2>
+                    <p>show all</p>
+                </div>
+                <div class="carousel-track flex">
+                    <div class="card music">
+                        <img src="images/t3i1.jpg" alt="img">
+                        <h5>Tum Hi Ho</h5>
+                        <p>Mithoon, Arijit Singh</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t3i2.jpg" alt="img">
+                        <h5>Badtameez Dil</h5>
+                        <p>	Pritam, Benny Dayal, Shefali Alvares</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t3i3.jpg" alt="img">
+                        <h5>Sanam Teri Kasam</h5>
+                        <p>Ankit Tiwari, Palak Muchhal</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t3i4.jpg" alt="img">
+                        <h5>Finding Her</h5>
+                        <p>	Kushagra, Saaheal, Bharath</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t3i5.jpg" alt="img">
+                        <h5>Young G.O.A.T</h5>
+                        <p>Cheema Y, Gur Sidhu</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t3i6.jpg" alt="img">
+                        <h5>Raanjhan</h5>
+                        <p>Sachet-Parampara, Parampara Tandon, Kausar Munir</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t3i7.jpg" alt="img">
+                        <h5>Bella Bella</h5>
+                        <p>Suresh Gangula, Bheems Ceciroleo, Nakash Aziz, Rohini Soratt, Ravi Teja</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t3i8.jpg" alt="img">
+                        <h5>3 Shaukk</h5>
+                        <p>Avvy Sra, Karan Aujla, Jaani, Jyotica Tangri</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t3i9.jpg" alt="img">
+                        <h5>What</h5>
+                        <p>Karan Aujla</p>
+                    </div>
+                    <div class="card music">
+                        <img src="images/t3i10.jpg" alt="img">
+                        <h5>Dopamine</h5>
+                        <p>Lavish Dhiman, Guru Randhawa, Gurjit Gill</p>
+                    </div>
+                </div>
+            </div>
+            <div class="popular-radio carousel-viewport">
+                <div class="heading">
+                    <h2>Popular radio</h2>
+                    <p>show all</p>
+                </div>
+                <div class="carousel-track flex">
+                    <div class="card">
+                        <img src="images/t4i1.jpg" alt="img">
+                        <h5>Arijit Singh Radio</h5>
+                        <p>With Sachin-Jigar, Jeet Gannguli, Pritam and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t4i2.jpg" alt="img">
+                        <h5>KK Radio</h5>
+                        <p>With Pritam, Shaarib Toshi, Vishal-Shekhar and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t4i3.jpg" alt="img">
+                        <h5>Shreya Ghoshal Radio</h5>
+                        <p>With A.R. Rahman, Arijit Singh, Atif Aslam and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t4i4.jpg" alt="img">
+                        <h5>Alka Yagnik Radio</h5>
+                        <p>With Vinod Rathod, Kumar Sanu, Udit Narayan and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t4i5.jpg" alt="img">
+                        <h5>Diljit Dosanjh Radio</h5>
+                        <p>With Karan Aujla, Shubh, AP Dhillon and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t4i6.jpg" alt="img">
+                        <h5>A.R. Rehman Radio</h5>
+                        <p>With Unnikrishnan, Chinmayi, Arijit Singh and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t4i7.jpg" alt="img">
+                        <h5>Honey Singh Radio</h5>
+                        <p>With Guru Randhawa, Pritam, Harrdy Sandhu and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t4i8.jpg" alt="img">
+                        <h5>Sidhu Moose Wala Radio</h5>
+                        <p>With Shubh, Prem Dhillon, AP Dhillon and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t4i9.jpg" alt="img">
+                        <h5>Kishore Kumar Radio</h5>
+                        <p>With Mukesh, Tabassum, Hemant Kumar and more</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t4i10.jpg" alt="img">
+                        <h5>Kumar Sanu Radio</h5>
+                        <p>With Jatin-Lalit, Alka Yagnik, Vinod Rathod and more</p>
+                    </div>
+                </div>
+            </div>
+            <div class="featured-charts carousel-viewport">
+                <div class="heading">
+                    <h2>Featured Charts</h2>
+                    <p>show all</p>
+                </div>
+                <div class="carousel-track flex">
+                    <div class="card">
+                        <img src="images/t5i1.jpg" alt="img">
+                        <h5>Top Songs - Global</h5>
+                        <p>Your weekly update of the most played tracks right now - Global.</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t5i2.jpg" alt="img">
+                        <h5>Top Songs - India</h5>
+                        <p>Your weekly update of the most played tracks right now - India.</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t5i3.jpg" alt="img">
+                        <h5>Top 50 - Global</h5>
+                        <p>Your daily update of the most played tracks right now - Global.</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t5i4.jpg" alt="img">
+                        <h5>Top 50 - India</h5>
+                        <p>Your daily update of the most played tracks right now - India.</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t5i5.jpg" alt="img">
+                        <h5>Viral 50 - Global</h5>
+                        <p>Your daily update of the most viral tracks right now - Global.</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/t5i6.jpg" alt="img">
+                        <h5>Viral 50 - India</h5>
+                        <p>Your daily update of the most viral tracks right now - India.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer flex">
+                <div class="Company">
+                    <h4>Company</h4>
+                    <ul>
+                        <li>About</li>
+                        <li>Jobs</li>
+                        <li>For the Record</li>
+                    </ul>
+                </div>
+                <div class="Communities">
+                    <h4>Communities</h4>
+                    <ul>
+                        <li>For Artists</li>
+                        <li>Developers</li>
+                        <li>Advertising</li>
+                        <li>Investors</li>
+                        <li>Vendors</li>
+                    </ul>
+                </div>
+                <div class="Useful-links">
+                    <h4>Useful links</h4>
+                    <ul>
+                        <li>Support</li>
+                        <li>Free Mobile App</li>
+                        <li>Popular by Country</li>
+                        <li>Import your music</li>
+                    </ul>
+                </div>
+                <div class="Spotify-Plans">
+                    <h4>Spotify Plans</h4>
+                    <ul>
+                        <li>Premium Lite</li>
+                        <li>Premium Standard</li>
+                        <li>Premium Platinum</li>
+                        <li>Premium Student</li>
+                        <li>Spotify Free</li>
+                    </ul>
+                </div>
+                <div class="social-media flex">
+                    <div><img src="images/instagram.png" alt="instagram"></div>
+                    <div><img src="images/twitter.png" alt="twitter"></div>
+                    <div><img src="images/facebook.png" alt="facebook"></div>
+                </div>
+            </div>
+            <div class="copyright">
+                <h4>&copy;2026 Spotify AB</h4>
+            </div>
+        </main>
+    </section>
+    <footer>
+        <div class="footer-left">
+            <h4>Preview of Spotify</h4>
+            <p>Sign up to get ultimate songs and podcasts with occasional ads. No credit card needed</p>
+        </div>
+        <div class="footer-right">
+            <button class="btn1">Sign up free</button>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
