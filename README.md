@@ -121,3 +121,9 @@ git clone https://github.com/2004M-chitranshu791113/spotify-clone.git
 
 This project is for educational purposes only.
 Not affiliated with Spotify.
+
+🖼️ Project Preview
+
+<img src="images/Screenshot-1.png" width="600">
+<img src="images/Screenshot-2.png" width="600">
+<img src="images/Screenshot-3.png" width="600">
